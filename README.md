@@ -2,7 +2,7 @@
 
 南山大学周辺の実道路網（OpenStreetMap）と3D建物データ（Project PLATEAU）を用いて、季節・時間帯ごとの建物の影を計算し、「日陰優先」「日向優先」「最短距離」の徒歩ルートを比較できる試作Webアプリです。PC・スマホのブラウザで動作します。
 
-公開URL: https://tasuku0224.github.io/shade-route-navi/
+公開URL: https://tasuku0224.github.io/album/shade-route/
 
 ## 使い方
 
